@@ -1,6 +1,5 @@
-# ============================================
-#        CALCULADORA SIMPLE EN PYTHON
-# ============================================
+### funciones de las operaciones 
+
 
 def sumar(a, b):
     return a + b
@@ -15,6 +14,7 @@ def dividir(a, b):
     if b == 0:
         return "Error: No se puede dividir entre cero"
     return a / b
+### Opciones de menu 
 
 def calculadora():
     print("==============================")
@@ -27,7 +27,7 @@ def calculadora():
     print("  4. Dividir")
     print("  5. Salir")
     print("==============================")
-
+### bucle while para 
     while True:
         opcion = input("\nElige una opcion (1-5): ")
 
@@ -59,5 +59,4 @@ def calculadora():
 
         print(f"\nResultado: {num1} {simbolo} {num2} = {resultado}")
 
-# Ejecutar la calculadora
 calculadora()
